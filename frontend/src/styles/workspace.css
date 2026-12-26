@@ -1,0 +1,277 @@
+.workspace,
+.reader-pane,
+.note-panel {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  position: relative;
+  background: white;
+}
+.workspace-head,
+.pane-title,
+.pdf-tools {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 0 12px;
+  min-height: 50px;
+  flex: none;
+  border-bottom: 1px solid var(--line);
+}
+.workspace-head {
+  height: 55px;
+  gap: 12px;
+}
+.work-panels .tree-pane {
+  width: 100%;
+  border: 0;
+}
+.divider {
+  width: 4px;
+  background: linear-gradient(to right, transparent 1px, var(--line) 1px 2px, transparent 2px);
+  transition: background 0.15s;
+  position: relative;
+  z-index: 9;
+}
+.divider:hover,
+.divider[data-resize-handle-active] {
+  background: #69ab9b;
+}
+.work-empty {
+  display: grid;
+  place-items: center;
+  height: 100%;
+}
+.pane-title {
+  min-height: 45px;
+  gap: 3px;
+  padding: 0 9px 0 16px;
+}
+.pane-title strong {
+  flex: 1;
+  font-size: 14px;
+}
+.pane-title small {
+  white-space: nowrap;
+  margin-right: 6px;
+}
+.danger {
+  color: var(--danger);
+}
+.reader-pane,
+.note-panel {
+  container-type: inline-size;
+}
+.reader-pane .md-reader {
+  padding: 28px 8cqw;
+}
+.word-reader .docx-wrapper {
+  background: #ecefed;
+  padding: 16px;
+}
+.word-reader .docx-wrapper > section.docx {
+  width: min(100%, 840px);
+  padding-inline: clamp(18px, 10cqw, 104px) !important;
+  box-shadow: 0 1px 6px #22392d1a;
+  overflow-wrap: anywhere;
+}
+.pdf-tools {
+  padding: 4px 8px;
+  gap: 2px;
+  flex-wrap: wrap;
+  justify-content: center;
+  color: var(--muted);
+  font-size: 12px;
+  min-height: 42px;
+}
+.pdf-tools form {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  white-space: nowrap;
+}
+.pdf-tools form input[type='number'] {
+  width: 46px;
+  appearance: textfield;
+  padding: 3px 4px;
+  font-size: 13px;
+  text-align: center;
+}
+.pdf-tools input::-webkit-inner-spin-button {
+  display: none;
+}
+.pdf-tools .btn-icon {
+  width: 28px;
+  height: 28px;
+}
+.pdf-tools .btn-soft {
+  margin-left: 3px;
+}
+.pdf-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  max-height: 35%;
+  padding: 12px;
+  overflow: auto;
+  box-shadow: 0 4px 10px #213e3311;
+  font-size: 13px;
+  color: var(--muted);
+  z-index: 3;
+}
+.pdf-menu button {
+  display: flex;
+  justify-content: space-between;
+  gap: 6px;
+  color: var(--ink);
+  align-items: center;
+  text-align: left;
+  padding: 5px;
+  border-radius: 6px;
+  overflow-wrap: anywhere;
+}
+.pdf-menu button:hover {
+  background: var(--wash);
+}
+.pdf-menu .row {
+  justify-content: space-between;
+}
+.find-box {
+  margin: 6px 12px;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+.find-box input.flex-fill {
+  min-width: min(118px, 100%);
+}
+.find-box small {
+  white-space: nowrap;
+}
+.pdf-viewport {
+  background: #ecefed;
+  position: relative;
+  padding: 16px 0;
+  overscroll-behavior: contain;
+}
+.pdf-sheet {
+  background: white;
+  margin: auto;
+  position: relative;
+  box-shadow: 0 1px 6px #22392d1a;
+}
+.pdf-sheet > canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.pdf-sheet .status-line {
+  position: absolute;
+  inset: 0;
+}
+.pdf-sheet .textLayer {
+  position: absolute;
+  inset: 0;
+  overflow: clip;
+  line-height: 1;
+  transform-origin: 0 0;
+  caret-color: transparent;
+  color: transparent;
+  text-align: initial;
+  --scale-round-x: 1px;
+  --scale-round-y: 1px;
+  --text-scale-factor: calc(var(--total-scale-factor) * var(--min-font-size, 1));
+  --min-font-size-inv: calc(1 / var(--min-font-size, 1));
+}
+.pdf-sheet .textLayer :is(span, br) {
+  position: absolute;
+  white-space: pre;
+  cursor: text;
+  transform-origin: 0 0;
+  color: transparent;
+}
+.pdf-sheet .textLayer :is(span, br)::selection {
+  color: transparent;
+  background: #75c8ff70;
+}
+.pdf-sheet .textLayer span:not(.markedContent) {
+  font-size: calc(var(--text-scale-factor) * var(--font-height));
+  transform: rotate(var(--rotate, 0deg)) scaleX(var(--scale-x, 1)) scale(var(--min-font-size-inv));
+}
+.textLayer .markedContent {
+  display: contents;
+}
+.textLayer span.found {
+  background: #ffb83680;
+}
+.textLayer ::highlight(pdf-find) {
+  background: #ffdd665c;
+}
+.textLayer ::highlight(pdf-current) {
+  background: #ff99258c;
+}
+.selection-bar {
+  position: fixed;
+  z-index: 40;
+  background: #1e3631;
+  box-shadow: var(--shadow);
+  border-radius: 9px;
+  padding: 4px;
+  display: flex;
+}
+.selection-bar .btn {
+  color: #fff;
+}
+.selection-bar .btn:hover {
+  color: white;
+  background: #3b574f;
+}
+.context-preview {
+  border-radius: 9px;
+  padding: 4px 10px 8px;
+  background: var(--wash);
+  border: 1px solid var(--line);
+  font-size: 13px;
+  min-width: 0;
+}
+.context-preview img {
+  max-height: 160px;
+  max-width: 100%;
+  object-fit: contain;
+}
+.context-preview p {
+  max-height: 100px;
+  overflow: auto;
+}
+@media (max-width: 700px) {
+  .workspace-head {
+    gap: 5px;
+    padding: 0 8px;
+  }
+  .workspace-head strong {
+    display: none;
+  }
+}
+
+.work-panels {
+  position: relative;
+}
+.desk-panels {
+  height: 100%;
+  min-width: 0;
+}
+.mobile-pane {
+  position: absolute;
+  inset: 0;
+  z-index: 10;
+  background: var(--surface);
+}
+@container (max-width:430px) {
+  .note-panel .milkdown .ProseMirror {
+    padding: 18px 20px 80px;
+  }
+  .note-panel .pane-title {
+    padding-inline: 8px;
+    gap: 1px;
+  }
+}

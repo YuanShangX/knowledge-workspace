@@ -1,0 +1,122 @@
+#print-note {
+  display: none;
+}
+@media print {
+  @page {
+    size: A4;
+    margin: 18mm 19mm 20mm;
+    @bottom-left {
+      content: '知屿  /  学习笔记';
+      font:
+        9pt 'Microsoft YaHei',
+        sans-serif;
+      color: #62756f;
+    }
+    @bottom-right {
+      content: counter(page) '  /  ' counter(pages);
+      font:
+        9pt Arial,
+        sans-serif;
+      color: #62756f;
+    }
+  }
+  body:has(#print-note) {
+    margin: 0;
+    background: #fff;
+  }
+  body:has(#print-note) > :not(#print-note):not(:has(#print-note)) {
+    display: none !important;
+  }
+  #print-note {
+    --brand: #116558;
+    --brand-dark: #09493f;
+    --line: #cad9d3;
+    --wash: #eef5f1;
+    display: block;
+    color: #182b26;
+    font:
+      11pt/1.75 'Segoe UI',
+      'PingFang SC',
+      'Microsoft YaHei',
+      sans-serif;
+    overflow-wrap: anywhere;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+  #print-note :where(h1, h2, h3, h4, h5, h6, p, ol, ul, blockquote, pre, table, hr) {
+    margin: 0;
+  }
+  #print-note > h1 {
+    font-size: 22pt;
+    font-weight: 650;
+    line-height: 1.45;
+    color: var(--brand-dark);
+    padding-bottom: 12pt;
+    border-bottom: 1.5pt solid var(--brand);
+    margin-bottom: 18pt;
+  }
+  #print-note .markdown-body {
+    font-size: 11pt;
+    line-height: 1.8;
+  }
+  #print-note .markdown-body > * + * {
+    margin-top: 0.78em;
+  }
+  #print-note .markdown-body :is(h1, h2, h3, h4, h5, h6) {
+    margin-block: 1.25em 0.5em;
+    color: var(--brand-dark);
+  }
+  #print-note .markdown-body > :first-child {
+    margin-top: 0;
+  }
+  #print-note :is(h1, h2, h3, h4, h5, h6) {
+    break-after: avoid;
+  }
+  #print-note :is(p, li, pre) {
+    orphans: 3;
+    widows: 3;
+  }
+  #print-note :is(blockquote, tr, .katex-display) {
+    break-inside: avoid;
+  }
+  #print-note pre {
+    font-size: 10pt;
+    border: 1px solid var(--line);
+    background: #f5f8f7;
+    color: #16362f;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    overflow: visible;
+  }
+  #print-note pre code {
+    white-space: inherit;
+  }
+  #print-note table {
+    display: table;
+    width: 100%;
+    table-layout: fixed;
+    font-size: 10pt;
+    overflow: visible;
+  }
+  #print-note thead {
+    display: table-header-group;
+  }
+  #print-note :is(td, th) {
+    text-align: left;
+    overflow-wrap: anywhere;
+    padding: 0.38em 0.65em;
+  }
+  #print-note .katex-display {
+    overflow: visible;
+    max-width: 100%;
+  }
+  #print-note .katex-display > .katex {
+    white-space: normal;
+  }
+  #print-note .katex-display .base {
+    white-space: nowrap;
+  }
+  #print-note a {
+    text-decoration-color: #82a99d;
+  }
+}

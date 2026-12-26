@@ -1,0 +1,25 @@
+[
+  {
+    "school_name": "中山大学",
+    "college_name": "计算机学院",
+    "study_type": "全日制",
+    "year": 2026,
+    "checked_on": "2026-12-25",
+    "source_url": "https://cse.sysu.edu.cn/article/3475",
+    "programs": [
+      {
+        "major_code": "081200",
+        "major_name": "计算机科学与技术",
+        "enroll_count": 65,
+        "retest_score_line": "总分 344，政治 45、外语 45、两门业务课各 60"
+      },
+      {
+        "major_code": "085404",
+        "major_name": "计算机技术",
+        "enroll_count": 214,
+        "retest_score_line": "总分 379，政治 50、外语 50、两门业务课各 60"
+      }
+    ],
+    "count_note": "普通计划拟招生总数，含已招推免生。少干及退役士兵计划另计。"
+  }
+]

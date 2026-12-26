@@ -1,0 +1,74 @@
+.note-panel .milkdown {
+  --crepe-color-primary: var(--brand);
+  --crepe-color-on-background: var(--ink);
+  --crepe-color-background: #fff;
+  --crepe-font-title: inherit;
+  --crepe-font-default: inherit;
+  min-height: 100%;
+}
+.note-panel .milkdown .ProseMirror {
+  min-height: 60vh;
+  padding: 28px 40px 120px;
+  font-size: 15px;
+  line-height: 1.85;
+  overflow-wrap: anywhere;
+  outline: none;
+}
+.note-panel .milkdown .ProseMirror h1 {
+  font-size: 26px;
+}
+.note-panel .milkdown .ProseMirror h2 {
+  font-size: 21px;
+}
+.note-panel .milkdown .ProseMirror h3 {
+  font-size: 18px;
+}
+.note-panel .milkdown .ProseMirror h1,
+.note-panel .milkdown .ProseMirror h2,
+.note-panel .milkdown .ProseMirror h3 {
+  line-height: 1.55;
+  font-weight: 600;
+  margin-block: 0.75em 0.25em;
+}
+.note-panel .milkdown .ProseMirror blockquote {
+  margin: 12px 0;
+}
+.note-panel textarea.source-view {
+  border: 0;
+  border-radius: 0;
+  width: 100%;
+  flex: 1;
+  padding: 24px 26px;
+  resize: none;
+  font-family: Consolas, 'Microsoft YaHei', monospace;
+  line-height: 1.9;
+}
+.note-panel textarea.source-view:focus {
+  box-shadow: none;
+}
+.note-writing .milkdown .ProseMirror table {
+  width: 100%;
+}
+.insert-options {
+  max-height: min(42vh, 380px);
+}
+.insert-options button {
+  width: 100%;
+  overflow-wrap: anywhere;
+}
+.insert-options span small {
+  display: block;
+  margin-top: 3px;
+}
+@container (width < 300px) {
+  .note-panel .pane-title {
+    flex-wrap: wrap;
+    padding-block: 5px;
+  }
+  .note-panel .pane-title strong {
+    flex: 1 1 calc(100% - 92px);
+  }
+  .note-panel .pane-title small {
+    margin-left: auto;
+  }
+}

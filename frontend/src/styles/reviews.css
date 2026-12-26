@@ -1,0 +1,49 @@
+.review-progress {
+  background: var(--tint);
+  border: 1px solid #c8e3d8;
+  border-radius: 12px;
+  padding: 16px 18px;
+  color: var(--brand-dark);
+  overflow-wrap: anywhere;
+}
+.review-progress .row {
+  gap: 14px;
+}
+.review-progress .flex-fill {
+  flex-basis: 225px;
+}
+.review-progress p {
+  margin-top: 3px;
+  font-size: 13px;
+}
+.review-progress small {
+  display: block;
+  margin-top: 4px;
+}
+.review-progress.failed {
+  color: var(--danger);
+  background: #fff5f2;
+  border-color: #f4d6d0;
+}
+.review-progress.cancelled {
+  color: var(--muted);
+  background: var(--wash);
+  border-color: var(--line);
+}
+.review-progress .problem {
+  margin-top: 10px;
+}
+.review-form:disabled {
+  opacity: 0.7;
+}
+.review-form:disabled .picker > label {
+  cursor: default;
+}
+@media (max-width: 560px) {
+  .review-progress .row {
+    align-items: flex-start;
+  }
+  .review-progress .btn {
+    margin-left: 35px;
+  }
+}

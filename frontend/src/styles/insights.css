@@ -1,0 +1,119 @@
+.insight-stats,
+.insight-distribution {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.insight-distribution {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+}
+.insight-stats .panel {
+  padding: 18px 20px;
+}
+.insight-stats .panel .row {
+  font-size: 13px;
+  color: var(--muted);
+}
+.insight-stats svg {
+  color: var(--brand);
+}
+.insight-stats b {
+  display: block;
+  color: var(--brand-dark);
+  font-size: 25px;
+  margin: 8px 0 4px;
+  font-variant-numeric: tabular-nums;
+}
+.insights a {
+  font-size: 13px;
+  color: var(--brand);
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+.insights a:hover {
+  text-decoration: underline;
+}
+.insights-caption {
+  margin-top: -9px;
+}
+.ability-row progress {
+  margin: 7px 0 3px;
+  height: 7px;
+  display: block;
+}
+.ability-row b {
+  color: var(--brand);
+}
+.error-kind progress::-webkit-progress-value {
+  background: #c18753;
+}
+.error-kind progress::-moz-progress-bar {
+  background: #c18753;
+}
+.insight-distribution p,
+.assess-box p {
+  font-size: 13px;
+  line-height: 1.9;
+  color: var(--muted);
+}
+.assess-box.panel {
+  background: linear-gradient(112deg, #eaf6f0, #f8fbfa);
+  border-color: #d7e9e0;
+}
+.assess-box .flex-fill {
+  flex-basis: 220px;
+}
+.assess-box h2 {
+  margin-bottom: 5px;
+  color: var(--brand-dark);
+}
+.stage-report li {
+  list-style: disc;
+  margin: 7px 0 0 20px;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+.stage-report h3 {
+  font-size: 14px;
+}
+.report-limit {
+  font-size: 13px;
+  background: var(--wash);
+  padding: 12px;
+  border-radius: 10px;
+  color: var(--muted);
+}
+.stage-report details summary {
+  color: var(--brand);
+  font-size: 13px;
+}
+.stage-report .insight-stats {
+  margin: 12px 0;
+}
+.companion-memory p {
+  white-space: pre-wrap;
+}
+.companion-memory .tag-ok {
+  overflow-wrap: anywhere;
+}
+@media (max-width: 960px) {
+  .insight-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .insight-distribution {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 620px) {
+  .insight-stats {
+    gap: 10px;
+  }
+  .insight-stats .panel {
+    padding: 12px;
+  }
+  .insight-stats b {
+    font-size: 19px;
+  }
+}

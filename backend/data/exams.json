@@ -1,0 +1,355 @@
+[
+  {
+    "exam_code": "kaoyan",
+    "exam_name": "考研 · 全国硕士研究生招生考试",
+    "cycle": "2027 年招生 · 全国初试",
+    "description": "先完成网报及网上确认，再参加初试。具体报考条件和科目以当年招生单位目录为准。",
+    "checked_on": "2026-12-25",
+    "subjects": [
+      "思想政治理论或管理类综合能力",
+      "外国语",
+      "业务课或专业基础综合"
+    ],
+    "timeline": [
+      {
+        "stage": "报名",
+        "start": "2026-10-15",
+        "end": "2026-10-24",
+        "note": "每天 9:00 至 22:00，预报名为 10 月 9 日至 12 日，按各地安排执行。"
+      },
+      {
+        "stage": "准考证",
+        "start": null,
+        "end": null,
+        "note": "考前约十天登录研招网下载，具体以平台开放时间为准。"
+      },
+      {
+        "stage": "考试",
+        "start": "2026-12-19",
+        "end": "2026-12-20",
+        "note": "北京时间，具体科目与考场见准考证。"
+      },
+      {
+        "stage": "查分",
+        "start": null,
+        "end": null,
+        "note": "留意招生单位或省级考试机构的成绩发布通知。"
+      }
+    ],
+    "official_links": [
+      {
+        "label": "统考网报",
+        "url": "https://yz.chsi.com.cn/yzwb/"
+      },
+      {
+        "label": "招生规定",
+        "url": "https://yz.chsi.com.cn/kyzx/jybzc/202609/20260924/2293971511.html"
+      },
+      {
+        "label": "初试查分",
+        "url": "https://yz.chsi.com.cn/apply/cjcx/"
+      }
+    ]
+  },
+  {
+    "exam_code": "cet46",
+    "exam_name": "英语四六级 · 全国大学英语四、六级考试",
+    "cycle": "2026 年下半年 · 全国笔试",
+    "description": "英语四级、英语六级的报考要求与报名时间由所在学校公布。口试和笔试分别安排。",
+    "checked_on": "2026-12-25",
+    "subjects": [
+      "写作",
+      "听力理解",
+      "阅读理解",
+      "翻译"
+    ],
+    "timeline": [
+      {
+        "stage": "报名",
+        "start": null,
+        "end": null,
+        "note": "报名时间以所在省份和学校通知为准。"
+      },
+      {
+        "stage": "准考证",
+        "start": "2026-12-01",
+        "end": null,
+        "note": "笔试准考证 9:00 起开放打印。"
+      },
+      {
+        "stage": "考试",
+        "start": "2026-12-12",
+        "end": null,
+        "note": "上午四级，下午六级。口试为 11 月 21 日至 22 日。"
+      },
+      {
+        "stage": "查分",
+        "start": null,
+        "end": null,
+        "note": "以中国教育考试网通知为准，成绩发布 10 个工作日后可下载电子成绩报告单。"
+      }
+    ],
+    "official_links": [
+      {
+        "label": "报名与准考证",
+        "url": "https://cet-bm.neea.edu.cn/"
+      },
+      {
+        "label": "考试公告",
+        "url": "https://cet.neea.edu.cn/html1/report/2609/1-1.htm"
+      },
+      {
+        "label": "成绩查询",
+        "url": "https://cet.neea.edu.cn/cet/"
+      }
+    ]
+  },
+  {
+    "exam_code": "ntce",
+    "exam_name": "教资 · 中小学教师资格考试",
+    "cycle": "2026 年下半年 · 湖北面试",
+    "description": "笔试对应科目全部合格且在有效期内方可报考面试。报名和考点安排按省份执行。",
+    "checked_on": "2026-12-25",
+    "subjects": [
+      "结构化问答",
+      "试讲或演示",
+      "答辩"
+    ],
+    "timeline": [
+      {
+        "stage": "报名",
+        "start": "2026-11-06",
+        "end": "2026-11-09",
+        "note": "湖北 10:00 开始，截止当日 16:00，11 月 11 日 24:00 前缴费。"
+      },
+      {
+        "stage": "准考证",
+        "start": "2026-11-30",
+        "end": "2026-12-06",
+        "note": "登录中国教育考试网打印。"
+      },
+      {
+        "stage": "考试",
+        "start": "2026-12-05",
+        "end": "2026-12-06",
+        "note": "各科目时间、地点以准考证为准。"
+      },
+      {
+        "stage": "查分",
+        "start": "2027-01-08",
+        "end": null,
+        "note": "1 月 8 日起通过中国教育考试网查询。"
+      }
+    ],
+    "official_links": [
+      {
+        "label": "报名与查分",
+        "url": "https://ntce.neea.edu.cn/"
+      },
+      {
+        "label": "各省公告",
+        "url": "https://ntce.neea.edu.cn/html1/report/2610/14-1.htm"
+      },
+      {
+        "label": "湖北安排",
+        "url": "https://www.hbea.edu.cn/html/2026-10/16204.html"
+      }
+    ]
+  },
+  {
+    "exam_code": "guokao",
+    "exam_name": "考公 · 国家公务员考试（国考）",
+    "cycle": "2027 年度 · 中央机关及其直属机构",
+    "description": "本批次为中央机关及其直属机构招录。地方公务员考试以各地公告为准。",
+    "checked_on": "2026-12-25",
+    "subjects": [
+      "行政职业能力测验",
+      "申论",
+      "部分职位加试专业科目"
+    ],
+    "timeline": [
+      {
+        "stage": "报名",
+        "start": "2026-10-15",
+        "end": "2026-10-24",
+        "note": "8:00 开始，截止当日 18:00，11 月 1 日至 6 日进行报名确认。"
+      },
+      {
+        "stage": "准考证",
+        "start": "2026-11-23",
+        "end": "2026-11-29",
+        "note": "打印截止当日 15:00。"
+      },
+      {
+        "stage": "考试",
+        "start": "2026-11-29",
+        "end": null,
+        "note": "公共科目笔试，专业科目安排在 11 月 28 日。"
+      },
+      {
+        "stage": "查分",
+        "start": null,
+        "end": null,
+        "note": "官方公布的查询月份为 2027 年 1 月，具体时间另行通知。"
+      }
+    ],
+    "official_links": [
+      {
+        "label": "招录专题",
+        "url": "http://bm.scs.gov.cn/kl2027"
+      },
+      {
+        "label": "招考公告",
+        "url": "https://shanghai.chinatax.gov.cn/tax/xxgk/rsxx/202610/t481763.html"
+      }
+    ]
+  },
+  {
+    "exam_code": "shiye-zhangye",
+    "exam_name": "考编 · 事业单位公开招聘",
+    "cycle": "2026 年 · 甘肃张掖市",
+    "description": "此批次仅适用于张掖市事业单位招聘，各地单位岗位条件、报名时间和考试类别均有差异。",
+    "checked_on": "2026-12-25",
+    "subjects": [
+      "职业能力倾向测验",
+      "综合应用能力"
+    ],
+    "timeline": [
+      {
+        "stage": "报名",
+        "start": "2026-09-07",
+        "end": "2026-09-11",
+        "note": "首日 9:00 至截止日 18:00，缴费截至 9 月 13 日 18:00。"
+      },
+      {
+        "stage": "准考证",
+        "start": "2026-10-13",
+        "end": "2026-10-17",
+        "note": "9:00 起打印，截至 10 月 17 日 9:00。"
+      },
+      {
+        "stage": "考试",
+        "start": "2026-10-17",
+        "end": null,
+        "note": "上午两科连续进行。"
+      },
+      {
+        "stage": "查分",
+        "start": null,
+        "end": null,
+        "note": "通过甘肃人事考试网查询，以市人社局通知为准。"
+      }
+    ],
+    "official_links": [
+      {
+        "label": "市人社局公告",
+        "url": "https://www.zhangye.gov.cn/rsj/dzdt/tzgg/202609/t20260901_1581350.html"
+      },
+      {
+        "label": "报名与查询",
+        "url": "https://ks.rst.gansu.gov.cn/"
+      }
+    ]
+  },
+  {
+    "exam_code": "ncre",
+    "exam_name": "全国计算机等级考试（NCRE）",
+    "cycle": "2027 年 3 月 · 全国考试 / 北京报名",
+    "description": "分一至四级，科目、报名窗口和可报考考点按省份查询。此处报名期间为北京考区。",
+    "checked_on": "2026-12-25",
+    "subjects": [
+      "一级计算机基础及办公应用",
+      "二级程序设计或办公应用",
+      "三级技术类",
+      "四级工程师类"
+    ],
+    "timeline": [
+      {
+        "stage": "报名",
+        "start": "2026-12-25",
+        "end": "2026-12-29",
+        "note": "北京 9:00 开始，截止当日 17:00，其他省份见官方报名表。"
+      },
+      {
+        "stage": "准考证",
+        "start": null,
+        "end": null,
+        "note": "按所在考区规定登录报名系统打印。"
+      },
+      {
+        "stage": "考试",
+        "start": "2027-03-27",
+        "end": "2027-03-29",
+        "note": "全国考试窗口，个人场次以准考证为准。"
+      },
+      {
+        "stage": "查分",
+        "start": null,
+        "end": null,
+        "note": "中国教育考试网开放后查询。"
+      }
+    ],
+    "official_links": [
+      {
+        "label": "各省安排与报名",
+        "url": "https://ncre.neea.edu.cn/html1/report/2612/54-1.htm"
+      },
+      {
+        "label": "考试大纲与查分",
+        "url": "https://ncre.neea.edu.cn/"
+      }
+    ]
+  },
+  {
+    "exam_code": "ruankao",
+    "exam_name": "软考 · 计算机技术与软件专业技术资格考试",
+    "cycle": "2026 年下半年 · 全国考试",
+    "description": "分初、中、高三个级别。资格、考试批次和开考地区须以当次通知为准。",
+    "checked_on": "2026-12-25",
+    "subjects": [
+      "基础知识或综合知识",
+      "应用技术或案例分析",
+      "高级资格论文"
+    ],
+    "timeline": [
+      {
+        "stage": "报名",
+        "start": null,
+        "end": null,
+        "note": "报名窗口、缴费与报考资格以各地考试机构公告为准。"
+      },
+      {
+        "stage": "准考证",
+        "start": null,
+        "end": null,
+        "note": "登录报名系统，按照考区通知的时间下载准考证。"
+      },
+      {
+        "stage": "考试",
+        "start": "2026-10-24",
+        "end": "2026-10-25",
+        "note": "批次与场次以准考证为准。"
+      },
+      {
+        "stage": "查分",
+        "start": "2026-11-26",
+        "end": null,
+        "note": "已公布，可通过报名系统或成绩查询入口查看。"
+      }
+    ],
+    "official_links": [
+      {
+        "label": "报名与成绩",
+        "url": "https://www.ruankao.org.cn/"
+      },
+      {
+        "label": "全国批次",
+        "url": "https://www.ruankao.org.cn/article/content/2609211354254868000700041.html"
+      },
+      {
+        "label": "查分公告",
+        "url": "https://www.ruankao.org.cn/article/content/2611260914032870200780008.html"
+      }
+    ]
+  }
+]

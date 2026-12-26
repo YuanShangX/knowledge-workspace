@@ -1,0 +1,160 @@
+[
+  {
+    "school_name": "杭州电子科技大学",
+    "college_name": "计算机学院",
+    "year": 2025,
+    "study_type": "全日制",
+    "checked_on": "2026-12-25",
+    "source_url": "https://grs.hdu.edu.cn/2026/0929/c13800a301001/page.htm",
+    "official_links": [
+      {
+        "label": "复试线",
+        "url": "https://grs.hdu.edu.cn/2025/0326/c13498a276588/page.htm"
+      },
+      {
+        "label": "专业目录",
+        "url": "https://grs.hdu.edu.cn/2024/0930/c13800a271062/page.htm"
+      }
+    ],
+    "count_note": "实际录取总数含推免、调剂和士兵计划。分数统计含士兵计划，最低分可能低于普通复试线。均分取整。",
+    "programs": [
+      {
+        "major_code": "081200",
+        "major_name": "计算机科学与技术",
+        "exam_subjects": "101 思想政治理论、201 英语（一）、301 数学（一）、408 计算机学科专业基础",
+        "enroll_count": 112,
+        "retest_score_line": "总分 285，单科（满分 100 / 高于 100）34 / 51",
+        "min_admit_score": 285,
+        "avg_admit_score": 322,
+        "ratio_note": "一志愿报考 671 人 / 一志愿录取 100 人，约 6.71∶1（按校方人数换算）"
+      },
+      {
+        "major_code": "083500",
+        "major_name": "软件工程",
+        "exam_subjects": "101 思想政治理论、201 英语（一）、301 数学（一）、408 计算机学科专业基础",
+        "enroll_count": 30,
+        "retest_score_line": "总分 275，单科（满分 100 / 高于 100）34 / 51",
+        "min_admit_score": 282,
+        "avg_admit_score": 310,
+        "ratio_note": "一志愿报考 276 人 / 一志愿录取 30 人，约 9.20∶1（按校方人数换算）"
+      },
+      {
+        "major_code": "085404",
+        "major_name": "计算机技术",
+        "exam_subjects": "101 思想政治理论、201 英语（一）、301 数学（一）、408 计算机学科专业基础",
+        "enroll_count": 215,
+        "retest_score_line": "总分 295，单科（满分 100 / 高于 100）34 / 51",
+        "min_admit_score": 295,
+        "avg_admit_score": 324,
+        "ratio_note": "一志愿报考 1107 人 / 一志愿录取 201 人，约 5.51∶1（按校方人数换算）"
+      },
+      {
+        "major_code": "085405",
+        "major_name": "软件工程",
+        "exam_subjects": "101 思想政治理论、201 英语（一）、301 数学（一）、408 计算机学科专业基础",
+        "enroll_count": 72,
+        "retest_score_line": "总分 295，单科（满分 100 / 高于 100）34 / 51",
+        "min_admit_score": 296,
+        "avg_admit_score": 321,
+        "ratio_note": "一志愿报考 439 人 / 一志愿录取 71 人，约 6.18∶1（按校方人数换算）"
+      }
+    ]
+  },
+  {
+    "school_name": "杭州电子科技大学",
+    "college_name": "计算机学院",
+    "year": 2026,
+    "study_type": "全日制",
+    "checked_on": "2026-12-25",
+    "source_url": "https://grs.hdu.edu.cn/2026/0929/c13800a301001/page.htm",
+    "official_links": [
+      {
+        "label": "复试线",
+        "url": "https://grs.hdu.edu.cn/2026/0324/c13498a290580/page.htm"
+      },
+      {
+        "label": "专业目录",
+        "url": "https://grs.hdu.edu.cn/2025/0926/c13800a286163/page.htm"
+      }
+    ],
+    "count_note": "实际录取总数含推免、调剂和士兵计划。分数统计含士兵计划，最低分可能低于普通复试线。均分取整。",
+    "programs": [
+      {
+        "major_code": "081200",
+        "major_name": "计算机科学与技术",
+        "exam_subjects": "101 思想政治理论、201 英语（一）、301 数学（一）、408 计算机学科专业基础",
+        "enroll_count": 132,
+        "retest_score_line": "总分 325，单科（满分 100 / 高于 100）35 / 53",
+        "min_admit_score": 325,
+        "avg_admit_score": 355,
+        "ratio_note": "一志愿报考 1156 人 / 一志愿录取 114 人，约 10.14∶1（按校方人数换算）"
+      },
+      {
+        "major_code": "083500",
+        "major_name": "软件工程",
+        "exam_subjects": "101 思想政治理论、201 英语（一）、301 数学（一）、408 计算机学科专业基础",
+        "enroll_count": 32,
+        "retest_score_line": "总分 305，单科（满分 100 / 高于 100）35 / 53",
+        "min_admit_score": 305,
+        "avg_admit_score": 332,
+        "ratio_note": "一志愿报考 328 人 / 一志愿录取 31 人，约 10.58∶1（按校方人数换算）"
+      },
+      {
+        "major_code": "085404",
+        "major_name": "计算机技术",
+        "exam_subjects": "101 思想政治理论、201 英语（一）、301 数学（一）、408 计算机学科专业基础",
+        "enroll_count": 264,
+        "retest_score_line": "总分 325，单科（满分 100 / 高于 100）35 / 53",
+        "min_admit_score": 283,
+        "avg_admit_score": 354,
+        "ratio_note": "一志愿报考 1519 人 / 一志愿录取 235 人，约 6.46∶1（按校方人数换算）"
+      },
+      {
+        "major_code": "085405",
+        "major_name": "软件工程",
+        "exam_subjects": "101 思想政治理论、201 英语（一）、301 数学（一）、408 计算机学科专业基础",
+        "enroll_count": 70,
+        "retest_score_line": "总分 290，单科（满分 100 / 高于 100）35 / 53",
+        "min_admit_score": 290,
+        "avg_admit_score": 331,
+        "ratio_note": "一志愿报考 302 人 / 一志愿录取 70 人，约 4.31∶1（按校方人数换算）"
+      }
+    ]
+  },
+  {
+    "school_name": "杭州电子科技大学",
+    "college_name": "计算机学院",
+    "year": 2027,
+    "study_type": "全日制",
+    "checked_on": "2026-12-25",
+    "source_url": "https://grs.hdu.edu.cn/2026/0929/c13800a301001/page.htm",
+    "official_links": [],
+    "count_note": "拟招生人数，含拟接收推免生，最终以实际下达的计划为准。",
+    "programs": [
+      {
+        "major_code": "081200",
+        "major_name": "计算机科学与技术",
+        "exam_subjects": "101 思想政治理论、201 英语（一）、301 数学（一）、408 计算机学科专业基础",
+        "enroll_count": 118
+      },
+      {
+        "major_code": "083500",
+        "major_name": "软件工程",
+        "exam_subjects": "101 思想政治理论、201 英语（一）、301 数学（一）、408 计算机学科专业基础",
+        "enroll_count": 28
+      },
+      {
+        "major_code": "085404",
+        "major_name": "计算机技术",
+        "exam_subjects": "101 思想政治理论、201 英语（一）、301 数学（一）、408 计算机学科专业基础",
+        "enroll_count": 237
+      },
+      {
+        "major_code": "085405",
+        "major_name": "软件工程",
+        "exam_subjects": "101 思想政治理论、201 英语（一）、301 数学（一）、408 计算机学科专业基础",
+        "enroll_count": 63
+      }
+    ]
+  }
+]

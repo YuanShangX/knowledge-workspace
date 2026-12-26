@@ -1,0 +1,58 @@
+.knowledge-grid {
+  grid-template-columns: minmax(265px, 1fr) minmax(0, 1.65fr);
+}
+.branch .branch {
+  margin-left: 13px;
+  border-left: 1px solid var(--line);
+  padding-left: 6px;
+}
+.branch-row {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #354641;
+  font-size: 14px;
+  border-radius: 7px;
+  padding: 0 8px;
+}
+.branch-row:hover {
+  background: var(--wash);
+}
+.branch-row.selected {
+  background: var(--tint);
+  color: var(--brand);
+}
+.branch-row > button {
+  min-height: 38px;
+}
+.branch-row > :first-child {
+  width: 17px;
+}
+.branch-row button[aria-expanded='true'] svg {
+  transform: rotate(90deg);
+}
+.branch-row small {
+  white-space: nowrap;
+}
+.mastery {
+  border-radius: 12px;
+  background: #f1f7f4;
+  padding: 18px;
+  color: #28493e;
+}
+.mastery b {
+  color: var(--brand);
+  font-size: 20px;
+}
+.mastery progress {
+  margin: 9px 0;
+}
+.mastery small {
+  display: block;
+  margin-top: 8px;
+}
+@media (max-width: 900px) {
+  .knowledge-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
