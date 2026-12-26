@@ -6,7 +6,7 @@
   flex-direction: column;
   min-width: 0;
   position: relative;
-  background: white;
+  background: var(--canvas);
 }
 .workspace-head,
 .pane-title,
@@ -36,7 +36,7 @@
 }
 .divider:hover,
 .divider[data-resize-handle-active] {
-  background: #69ab9b;
+  background: var(--focus);
 }
 .work-empty {
   display: grid;
@@ -67,13 +67,13 @@
   padding: 28px 8cqw;
 }
 .word-reader .docx-wrapper {
-  background: #ecefed;
+  background: var(--viewer);
   padding: 16px;
 }
 .word-reader .docx-wrapper > section.docx {
   width: min(100%, 840px);
   padding-inline: clamp(18px, 10cqw, 104px) !important;
-  box-shadow: 0 1px 6px #22392d1a;
+  box-shadow: var(--shadow-sm);
   overflow-wrap: anywhere;
 }
 .pdf-tools {
@@ -115,7 +115,7 @@
   max-height: 35%;
   padding: 12px;
   overflow: auto;
-  box-shadow: 0 4px 10px #213e3311;
+  box-shadow: var(--shadow-sm);
   font-size: 13px;
   color: var(--muted);
   z-index: 3;
@@ -149,16 +149,21 @@
   white-space: nowrap;
 }
 .pdf-viewport {
-  background: #ecefed;
+  background: var(--viewer);
   position: relative;
   padding: 16px 0;
   overscroll-behavior: contain;
 }
-.pdf-sheet {
+.pdf-sheet,
+.word-reader .docx-wrapper > section.docx {
+  color-scheme: light;
+  color: #202022;
   background: white;
+}
+.pdf-sheet {
   margin: auto;
   position: relative;
-  box-shadow: 0 1px 6px #22392d1a;
+  box-shadow: var(--shadow-sm);
 }
 .pdf-sheet > canvas {
   display: block;
@@ -166,6 +171,7 @@
   height: 100%;
 }
 .pdf-sheet .status-line {
+  color: #606065;
   position: absolute;
   inset: 0;
 }
@@ -213,18 +219,18 @@
 .selection-bar {
   position: fixed;
   z-index: 40;
-  background: #1e3631;
+  background: var(--brand);
   box-shadow: var(--shadow);
   border-radius: 9px;
   padding: 4px;
   display: flex;
 }
 .selection-bar .btn {
-  color: #fff;
+  color: var(--on-brand);
 }
-.selection-bar .btn:hover {
-  color: white;
-  background: #3b574f;
+.selection-bar .btn:enabled:hover {
+  color: var(--on-brand);
+  background: var(--brand-hover);
 }
 .context-preview {
   border-radius: 9px;

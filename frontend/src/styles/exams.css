@@ -68,7 +68,7 @@
   background: var(--wash);
   padding: 12px 14px;
   border-radius: 9px;
-  color: #415c55;
+  color: var(--text);
 }
 .exam-timeline {
   padding: 6px 0 0 9px;
@@ -90,17 +90,17 @@
   content: '';
   width: 11px;
   height: 11px;
-  border: 2px solid #bbc8c4;
+  border: 2px solid var(--scroll);
   position: absolute;
   left: -6.5px;
   top: 6px;
   border-radius: 50%;
-  background: white;
-  box-shadow: 0 0 0 4px white;
+  background: var(--surface);
+  box-shadow: 0 0 0 4px var(--surface);
 }
 .exam-timeline li.past:before {
-  background: #a3bcb3;
-  border-color: #a3bcb3;
+  background: var(--subtle);
+  border-color: var(--subtle);
 }
 .exam-timeline li.current:before {
   background: var(--brand);

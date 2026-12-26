@@ -5,6 +5,7 @@ import { BrowserRouter } from 'react-router'
 import { Toaster } from 'sonner'
 import { queries } from './api/client'
 import { App } from './App'
+import { useTheme } from './stores/theme'
 import { Loading } from './components/ui/common'
 import './styles/base.css'
 
@@ -33,8 +34,10 @@ function watchWidth(notify: () => void) {
 }
 function Notifications() {
   const narrow = useSyncExternalStore(watchWidth, () => smallScreen.matches)
+  const dark = useTheme((state) => state.theme === 'dark')
   return (
     <Toaster
+      theme={dark ? 'dark' : 'light'}
       position={narrow ? 'top-center' : 'bottom-center'}
       mobileOffset={{ top: 'calc(14px + env(safe-area-inset-top))' }}
       richColors

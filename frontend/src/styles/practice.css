@@ -24,7 +24,7 @@
   color: var(--brand);
 }
 .paper-card:hover {
-  border-color: #80a99b;
+  border-color: var(--focus);
   box-shadow: var(--shadow);
 }
 .paper-card strong {
@@ -78,8 +78,8 @@
   background: var(--wash);
 }
 .answer-options label.chosen {
-  background: #f0f8f4;
-  border-color: #8cbba9;
+  background: var(--active-bg);
+  border-color: var(--focus);
 }
 .answer-options label strong {
   font-size: 13px;
@@ -94,13 +94,13 @@
   gap: 7px;
 }
 .question-links button {
-  background: #f3f5f4;
+  background: var(--wash);
   border-radius: 7px;
   padding: 6px;
 }
 .question-links .filled {
   background: var(--brand);
-  color: white;
+  color: var(--on-brand);
 }
 .sheet-score b {
   font-size: 36px;
@@ -112,13 +112,13 @@
 }
 .score-detail.correct,
 .question-links .good {
-  background: #eef8f3;
-  color: var(--brand);
+  background: var(--success-bg);
+  color: var(--success);
 }
 .score-detail.incorrect,
 .question-links .bad {
-  color: #a34c1d;
-  background: #fff5eb;
+  color: var(--warn);
+  background: var(--warn-bg);
 }
 .wrong-filters {
   display: grid;
@@ -185,8 +185,8 @@
   }
 }
 .answer-options label.missed {
-  background: #fff4f0;
-  border-color: #ecac97;
+  background: var(--danger-bg);
+  border-color: var(--error-line);
 }
 .answer-options label.missed strong,
 .answer-options label.missed svg {

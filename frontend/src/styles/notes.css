@@ -1,7 +1,24 @@
 .note-panel .milkdown {
   --crepe-color-primary: var(--brand);
   --crepe-color-on-background: var(--ink);
-  --crepe-color-background: #fff;
+  --crepe-color-background: var(--canvas);
+  --crepe-color-surface: var(--wash);
+  --crepe-color-surface-low: var(--hover);
+  --crepe-color-on-surface: var(--ink);
+  --crepe-color-on-surface-variant: var(--muted);
+  --crepe-color-outline: var(--focus);
+  --crepe-color-secondary: var(--tint);
+  --crepe-color-on-secondary: var(--ink);
+  --crepe-color-inverse: var(--hover);
+  --crepe-color-on-inverse: var(--ink);
+  --crepe-color-inline-code: var(--danger);
+  --crepe-color-error: var(--danger);
+  --crepe-color-hover: var(--hover);
+  --crepe-color-selected: var(--tint);
+  --crepe-color-inline-area: var(--track);
+  --crepe-color-scheme: var(--scheme);
+  --crepe-shadow-1: var(--shadow-sm);
+  --crepe-shadow-2: var(--shadow);
   --crepe-font-title: inherit;
   --crepe-font-default: inherit;
   min-height: 100%;
@@ -33,7 +50,14 @@
 .note-panel .milkdown .ProseMirror blockquote {
   margin: 12px 0;
 }
+.note-panel .milkdown .milkdown-code-block {
+  border-radius: 9px;
+}
+.note-panel .milkdown .cm-editor {
+  border-radius: 6px;
+}
 .note-panel textarea.source-view {
+  background: var(--canvas);
   border: 0;
   border-radius: 0;
   width: 100%;

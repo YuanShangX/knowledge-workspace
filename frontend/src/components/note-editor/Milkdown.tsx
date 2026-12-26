@@ -6,11 +6,12 @@ import { linkTooltip } from '@milkdown/crepe/feature/link-tooltip'
 import { blockEdit } from '@milkdown/crepe/feature/block-edit'
 import { placeholder } from '@milkdown/crepe/feature/placeholder'
 import { toolbar } from '@milkdown/crepe/feature/toolbar'
-import { codeMirror } from '@milkdown/crepe/feature/code-mirror'
+import { codeMirror, setCodeMirrorTheme } from '@milkdown/crepe/feature/code-mirror'
 import { table } from '@milkdown/crepe/feature/table'
 import { latex } from '@milkdown/crepe/feature/latex'
 import { languages } from '@codemirror/language-data'
 import { oneDark } from '@codemirror/theme-one-dark'
+import { useTheme } from '@/stores/theme'
 import '@milkdown/crepe/theme/common/style.css'
 import '@milkdown/crepe/theme/frame.css'
 import 'katex/dist/katex.min.css'
@@ -34,6 +35,7 @@ export function Milkdown({
   useEffect(() => {
     const host = document.createElement('div')
     root.current!.appendChild(host)
+    let dark = useTheme.getState().theme === 'dark'
     const editor = new CrepeBuilder({
       root: host,
       defaultValue: events.current.initial,
@@ -46,11 +48,19 @@ export function Milkdown({
       .addFeature(blockEdit)
       .addFeature(placeholder)
       .addFeature(toolbar)
-      .addFeature(codeMirror, { languages: [...languages], theme: oneDark })
+      .addFeature(codeMirror, { languages: [...languages], theme: dark ? oneDark : [] })
       .addFeature(table)
       .addFeature(latex)
     let active = true,
       created = false
+    // Reconfigure the existing code blocks without replacing the document or undo history.
+    function syncCodeTheme() {
+      const next = useTheme.getState().theme === 'dark'
+      if (!created || dark === next) return
+      editor.editor.action(setCodeMirrorTheme(next ? oneDark : []))
+      dark = next
+    }
+    const unsubscribe = useTheme.subscribe(syncCodeTheme)
     editor.on((listener) =>
       listener.markdownUpdated((_, md, prev) => {
         if (active && created && md !== prev) events.current.change(md)
@@ -64,6 +74,7 @@ export function Milkdown({
           return
         }
         created = true
+        syncCodeTheme()
         events.current.ready(editor)
       })
       .catch((error) => {
@@ -71,6 +82,7 @@ export function Milkdown({
       })
     return () => {
       active = false
+      unsubscribe()
       if (created) {
         events.current.ready(null)
         void editor.destroy()

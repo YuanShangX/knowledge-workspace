@@ -1,12 +1,12 @@
 .homework-drop {
   display: grid;
   place-items: center;
-  border: 1px dashed #9fbeb2;
+  border: 1px dashed var(--focus);
   border-radius: 12px;
   color: var(--brand);
   padding: 28px;
   gap: 12px;
-  background: #f4faf7;
+  background: var(--wash);
 }
 .homework-drop:hover {
   background: var(--tint);
@@ -32,12 +32,12 @@
   overflow: hidden;
   border: 1px solid var(--line);
   border-radius: 14px;
-  background: #edf1ef;
+  background: var(--viewer);
 }
 .grading-canvas header {
   padding: 8px 12px;
   border-bottom: 1px solid var(--line);
-  background: white;
+  background: var(--surface);
   font-size: 13px;
 }
 .grading-canvas header .row {
@@ -78,7 +78,7 @@
   overflow-wrap: anywhere;
 }
 .mark-bubble.correct {
-  background: var(--brand);
+  background: #116558;
 }
 .grading-sidebar {
   padding: 18px;
@@ -91,7 +91,7 @@
   line-height: 1.74;
 }
 .report-overview {
-  background: #f1f6f3;
+  background: var(--wash);
   padding: 15px;
   border-radius: 10px;
   gap: 12px;
@@ -109,16 +109,16 @@
   margin-top: 10px;
 }
 .grading-toc button {
-  color: #9d3229;
+  color: var(--danger);
   border-radius: 7px;
   min-width: 34px;
   padding: 5px;
-  background: #fff0ec;
+  background: var(--danger-bg);
   font-size: 13px;
 }
 .grading-toc button.correct {
-  color: var(--brand);
-  background: var(--tint);
+  color: var(--success);
+  background: var(--success-bg);
 }
 .grading-toc button[aria-pressed='true'] {
   outline: 1.5px solid currentColor;

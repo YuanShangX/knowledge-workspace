@@ -20,7 +20,9 @@
       color: #62756f;
     }
   }
+  :root:has(#print-note),
   body:has(#print-note) {
+    color-scheme: light;
     margin: 0;
     background: #fff;
   }
@@ -32,6 +34,12 @@
     --brand-dark: #09493f;
     --line: #cad9d3;
     --wash: #eef5f1;
+    --hover: #ecf2ee;
+    --text: #455b55;
+    --focus: #79b09d;
+    --link: #116558;
+    --code: #f5f8f7;
+    --code-text: #16362f;
     display: block;
     color: #182b26;
     font:

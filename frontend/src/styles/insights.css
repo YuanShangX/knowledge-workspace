@@ -47,10 +47,10 @@
   color: var(--brand);
 }
 .error-kind progress::-webkit-progress-value {
-  background: #c18753;
+  background: var(--warn);
 }
 .error-kind progress::-moz-progress-bar {
-  background: #c18753;
+  background: var(--warn);
 }
 .insight-distribution p,
 .assess-box p {
@@ -59,8 +59,8 @@
   color: var(--muted);
 }
 .assess-box.panel {
-  background: linear-gradient(112deg, #eaf6f0, #f8fbfa);
-  border-color: #d7e9e0;
+  background: linear-gradient(112deg, var(--active-bg), var(--surface));
+  border-color: var(--control-line);
 }
 .assess-box .flex-fill {
   flex-basis: 220px;

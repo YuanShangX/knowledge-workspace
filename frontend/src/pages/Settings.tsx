@@ -1,11 +1,12 @@
 import { useState } from 'react'
 import { useMutation } from '@tanstack/react-query'
-import { Check, LockKeyhole, MessageSquareText, Target } from 'lucide-react'
+import { Check, LockKeyhole, MessageSquareText, Palette, Target } from 'lucide-react'
 import { toast } from 'sonner'
 import { api, queries } from '@/api/client'
 import type { Account, Profile } from '@/api/auth'
 import { Button } from '@/components/ui/button'
 import { Modal, PasswordField, Problem } from '@/components/ui/common'
+import { ThemeOptions } from '@/components/ui/ThemePicker'
 
 const goals = [
   '日常专业课',
@@ -67,6 +68,16 @@ export function Settings({ user }: { user: Account }) {
             修改密码
           </Button>
         </div>
+        <section className="panel stack">
+          <div className="row between wrap">
+            <h2 className="row">
+              <Palette size={20} />
+              外观主题
+            </h2>
+            <small>切换后自动保存在此浏览器</small>
+          </div>
+          <ThemeOptions />
+        </section>
         <form
           className="stack"
           onSubmit={(e) => {

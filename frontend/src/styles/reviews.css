@@ -1,6 +1,6 @@
 .review-progress {
   background: var(--tint);
-  border: 1px solid #c8e3d8;
+  border: 1px solid var(--control-line);
   border-radius: 12px;
   padding: 16px 18px;
   color: var(--brand-dark);
@@ -22,8 +22,8 @@
 }
 .review-progress.failed {
   color: var(--danger);
-  background: #fff5f2;
-  border-color: #f4d6d0;
+  background: var(--danger-bg);
+  border-color: var(--error-line);
 }
 .review-progress.cancelled {
   color: var(--muted);

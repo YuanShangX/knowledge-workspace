@@ -3,7 +3,7 @@
   flex-direction: column;
   height: 100%;
   min-width: 0;
-  background: white;
+  background: var(--canvas);
   container-type: inline-size;
 }
 .chat-pane > .pane-title > svg {
@@ -14,7 +14,7 @@
   padding: 12px;
   display: grid;
   gap: 10px;
-  background: #fff;
+  background: var(--canvas);
   border-bottom: 1px solid var(--line);
 }
 .chat-options .row {
@@ -49,10 +49,10 @@
   padding: 10px 14px;
   align-self: flex-end;
   max-width: 94%;
-  background: #e5f2eb;
+  background: var(--hover);
   border-radius: 14px 14px 3px 14px;
   font-size: 14px;
-  color: #1c453c;
+  color: var(--ink);
   white-space: pre-wrap;
 }
 .question-bubble img {
@@ -87,20 +87,21 @@
   flex-wrap: wrap;
 }
 .tool-trace small {
-  background: #f4f6f4;
+  background: var(--wash);
   padding: 3px 7px;
   border-radius: 5px;
 }
 .composer {
   margin: 10px 12px 14px;
   padding: 9px 11px;
-  border: 1px solid #d2ded7;
-  box-shadow: 0 2px 10px #22352a08;
+  border: 1px solid var(--control-line);
+  background: var(--surface);
+  box-shadow: var(--shadow-sm);
   border-radius: 14px;
 }
 .composer:focus-within {
-  border-color: #6fa696;
-  box-shadow: 0 0 0 3px #13685509;
+  border-color: var(--focus);
+  box-shadow: var(--focus-ring);
 }
 .composer textarea,
 .composer textarea:focus {

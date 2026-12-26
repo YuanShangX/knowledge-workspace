@@ -5,6 +5,7 @@ import { api, queries, sessionChanged } from '@/api/client'
 import type { Account } from '@/api/auth'
 import { Button } from '@/components/ui/button'
 import { Brand, PasswordField, Problem } from '@/components/ui/common'
+import { ThemeMenu } from '@/components/ui/ThemePicker'
 import '@/styles/auth.css'
 
 export function Login({ register = false }: { register?: boolean }) {
@@ -21,6 +22,7 @@ export function Login({ register = false }: { register?: boolean }) {
   })
   return (
     <main className="auth-view">
+      <ThemeMenu login />
       <section className="art-panel">
         <Brand />
         <div className="hero-text">

@@ -1,12 +1,22 @@
 import * as Dropdown from '@radix-ui/react-dropdown-menu'
 import type { ReactNode } from 'react'
 import type { LucideIcon } from 'lucide-react'
-export function Menu({ trigger, children }: { trigger: ReactNode; children: ReactNode }) {
+import '@/styles/menu.css'
+
+export function Menu({
+  trigger,
+  children,
+  align = 'end',
+}: {
+  trigger: ReactNode
+  children: ReactNode
+  align?: 'start' | 'end'
+}) {
   return (
     <Dropdown.Root>
       <Dropdown.Trigger asChild>{trigger}</Dropdown.Trigger>
       <Dropdown.Portal>
-        <Dropdown.Content className="popup-menu" sideOffset={5} align="end" collisionPadding={8}>
+        <Dropdown.Content className="popup-menu" sideOffset={5} align={align} collisionPadding={8}>
           {children}
         </Dropdown.Content>
       </Dropdown.Portal>

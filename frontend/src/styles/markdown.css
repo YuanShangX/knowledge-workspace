@@ -39,14 +39,14 @@
   margin-top: 0.3em;
 }
 .markdown-body blockquote {
-  background: #f1f7f3;
-  border-left: 3px solid #79b09d;
-  color: #455b55;
+  background: var(--wash);
+  border-left: 3px solid var(--focus);
+  color: var(--text);
   padding: 0.5em 1em;
   border-radius: 0 6px 6px 0;
 }
 .markdown-body a {
-  color: var(--brand);
+  color: var(--link);
   text-decoration: underline;
 }
 .markdown-body table {
@@ -63,16 +63,17 @@
   background: var(--wash);
 }
 .markdown-body pre {
+  border: 1px solid var(--line);
   border-radius: 9px;
   padding: 1em;
-  background: #192e2a;
-  color: #e6f1ec;
+  background: var(--code);
+  color: var(--code-text);
   overflow: auto;
   white-space: pre;
 }
 .markdown-body :not(pre) > code {
   padding: 0.12em 0.33em;
-  background: #ecf2ee;
+  background: var(--hover);
   color: var(--brand-dark);
   border-radius: 4px;
 }

@@ -1,0 +1,148 @@
+/* Loaded before the app. Settings previews share the same palette as the workspace. */
+:root,
+.theme-sample {
+  --scheme: light;
+  --canvas: #ffffff;
+  --surface: #ffffff;
+  --float: #ffffff;
+  --segment-active: #ffffff;
+  --rail: #f7f7f8;
+  --tree: #fbfbfb;
+  --wash: #f6f6f7;
+  --hover: #efeff0;
+  --tint: #e9e9eb;
+  --line: #e6e6e7;
+  --control-line: #d5d5d8;
+  --track: #e6e6e8;
+  --scroll: #cacacd;
+  --viewer: #efeff0;
+  --ink: #202022;
+  --text: #424245;
+  --muted: #606065;
+  --subtle: #707075;
+  --brand: #202022;
+  --brand-dark: #111113;
+  --brand-hover: #39393c;
+  --on-brand: #ffffff;
+  --link: #235fab;
+  --focus: #78787e;
+  --selection: #cce2ff;
+  --selected-text: #11273f;
+  --success: #126347;
+  --success-bg: #e9f6ef;
+  --warn: #914109;
+  --warn-bg: #fff2e3;
+  --danger: #b52a34;
+  --danger-bg: #fff0ef;
+  --danger-solid: #b82f38;
+  --danger-hover: #94262c;
+  --switch-off: #9a9a9f;
+  --folder: #b77b2d;
+  --folder-fill: #f8d799;
+  --pdf: #c2473c;
+  --word: #3e72b7;
+  --code: #f6f6f7;
+  --code-text: #202022;
+  --shadow: 0 8px 32px #00000012, 0 2px 5px #0000000d;
+  --shadow-sm: 0 1px 3px #0000000d;
+  --veil: #00000052;
+  --sky: linear-gradient(150deg, #eeeeef, #f9f9f9 55%, #e0e2e4);
+  --scenery: saturate(0.2) contrast(0.94);
+  --mark: grayscale(1) contrast(1.5);
+}
+
+:root[data-theme='dark'],
+.theme-sample[data-swatch='dark'] {
+  --scheme: dark;
+  --canvas: #1e1e1f;
+  --surface: #252526;
+  --float: #2c2c2e;
+  --segment-active: #454548;
+  --rail: #171718;
+  --tree: #1b1b1c;
+  --wash: #2b2b2d;
+  --hover: #323235;
+  --tint: #39393c;
+  --line: #39393c;
+  --control-line: #505054;
+  --track: #414145;
+  --scroll: #525256;
+  --viewer: #151516;
+  --ink: #f1f1f2;
+  --text: #d4d4d7;
+  --muted: #b0b0b6;
+  --subtle: #a5a5ad;
+  --brand: #eeeeef;
+  --brand-dark: #ffffff;
+  --brand-hover: #d6d6d9;
+  --on-brand: #18181a;
+  --link: #8fc1ff;
+  --focus: #acacb4;
+  --selection: #345886;
+  --selected-text: #ffffff;
+  --success: #87dfb4;
+  --success-bg: #193b30;
+  --warn: #ffc187;
+  --warn-bg: #442f20;
+  --danger: #ff9a9d;
+  --danger-bg: #48272c;
+  --danger-solid: #bd303d;
+  --danger-hover: #cc3341;
+  --switch-off: #696970;
+  --folder: #eabc70;
+  --folder-fill: #7c5829;
+  --pdf: #ff9184;
+  --word: #94bcff;
+  --code: #161618;
+  --code-text: #ededf1;
+  --shadow: 0 12px 36px #00000052, 0 2px 6px #00000030;
+  --shadow-sm: 0 1px 4px #00000038;
+  --veil: #00000099;
+  --sky: linear-gradient(150deg, #25282e, #343940 55%, #232529);
+  --scenery: saturate(0.38) hue-rotate(40deg) brightness(0.45) contrast(1.06);
+  --mark: grayscale(1) contrast(1.5) invert(1);
+}
+
+:root[data-theme='lake'],
+.theme-sample[data-swatch='lake'] {
+  --rail: #f4f6f4;
+  --tree: #fafbf9;
+  --wash: #f5f8f6;
+  --hover: #eaf1ed;
+  --tint: #deede6;
+  --line: #e1e7e4;
+  --control-line: #d0dbd5;
+  --track: #e1eae5;
+  --scroll: #c2d1ca;
+  --viewer: #ecefed;
+  --ink: #202e2b;
+  --text: #34443f;
+  --muted: #556862;
+  --subtle: #60736d;
+  --brand: #116558;
+  --brand-dark: #09493f;
+  --brand-hover: #09493f;
+  --link: #116558;
+  --focus: #398372;
+  --selection: #bce5d6;
+  --selected-text: #173e35;
+  --code: #f1f7f3;
+  --code-text: #192e2a;
+  --sky: linear-gradient(#dbece5, #f9f4de 62%, #cee1d8);
+  --scenery: none;
+  --mark: none;
+}
+
+:root {
+  color-scheme: var(--scheme);
+  color: var(--ink);
+  background: var(--canvas);
+  --focus-ring: 0 0 0 3px color-mix(in srgb, var(--focus) 17%, transparent);
+  --error-line: color-mix(in srgb, var(--danger) 38%, var(--surface));
+  --active-bg: color-mix(in srgb, var(--tint) 56%, var(--surface));
+}
+
+.brand img,
+.nav-title img {
+  filter: var(--mark);
+}

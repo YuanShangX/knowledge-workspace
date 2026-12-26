@@ -86,6 +86,13 @@ test('PDF 划词标注、框选、并排笔记及导出', async ({ page }) => {
   await expect(editor.locator('.cm-content')).toContainText('print(42)')
   await expect(editor.locator('.cm-line span').first()).toBeVisible()
   await screenshot(page, 'note')
+  await page.getByTitle('切换主题').click()
+  await page.getByRole('menuitemradio', { name: '深色' }).click()
+  await expect(page.locator('html')).toHaveCSS('color-scheme', 'dark')
+  await expect(page.locator('.pdf-sheet')).toHaveCSS('background-color', 'rgb(255, 255, 255)')
+  await expect(page.locator('.pdf-sheet')).toHaveCSS('color-scheme', 'light')
+  await expect(editor.locator('.cm-content')).toContainText('print(42)')
+  await screenshot(page, 'theme-reader-dark')
   await page.getByTitle('导出笔记').click()
   const download = page.waitForEvent('download')
   await page.getByText('下载 Markdown').click()
@@ -99,15 +106,24 @@ test('PDF 划词标注、框选、并排笔记及导出', async ({ page }) => {
   for await (const data of await exported.createReadStream()) parts.push(data)
   expect(Buffer.concat(parts).subarray(0, 5).toString()).toBe('%PDF-')
   if (process.env.PW_SHOTS) await exported.saveAs('../.runtime/reading.pdf')
+  await page.emulateMedia({ media: 'print' })
   await page.evaluate(() =>
     window.addEventListener('beforeprint', () => {
       document.documentElement.dataset.printNote =
         document.querySelector('#print-note')?.textContent || ''
+      document.documentElement.dataset.printScheme = getComputedStyle(
+        document.documentElement,
+      ).colorScheme
+      document.documentElement.dataset.printPaper = getComputedStyle(document.body).backgroundColor
     }),
   )
   await page.getByTitle('导出笔记').click()
   await page.getByText('打印 / 另存为 PDF').click()
   await expect(page.locator('html')).toHaveAttribute('data-print-note', /重点/)
+  await expect(page.locator('html')).toHaveAttribute('data-print-scheme', 'light')
+  await expect(page.locator('html')).toHaveAttribute('data-print-paper', 'rgb(255, 255, 255)')
+  await page.emulateMedia({ media: 'screen' })
+  await expect(page.locator('html')).toHaveCSS('color-scheme', 'dark')
   await page.reload()
   await page.locator('.tree-main').getByText('检索笔记.md').click()
   await expect(editor).toContainText('重点', { timeout: 25000 })

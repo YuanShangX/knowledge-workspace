@@ -1,24 +1,9 @@
 @import 'tailwindcss';
 :root {
   font-family: Inter, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei UI', 'Microsoft YaHei', sans-serif;
-  color: #202e2b;
-  background: #fff;
   font-size: 14px;
   line-height: 1.6;
-  --ink: #202e2b;
-  --muted: #667470;
-  --subtle: #85918e;
-  --line: #e2e7e4;
-  --surface: #fff;
-  --wash: #f7f9f8;
-  --hover: #f0f4f2;
-  --brand: #116558;
-  --brand-dark: #09493f;
-  --tint: #e5f3ed;
-  --warn: #a45624;
-  --danger: #b7343b;
   --radius: 9px;
-  --shadow: 0 8px 32px #14342b16, 0 1px 3px #1c36280d;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
@@ -26,7 +11,7 @@
 * {
   box-sizing: border-box;
   scrollbar-width: thin;
-  scrollbar-color: #cbd4d0 transparent;
+  scrollbar-color: var(--scroll) transparent;
 }
 body {
   margin: 0;
@@ -67,8 +52,8 @@ summary:focus-visible {
   outline-offset: 3px;
 }
 ::selection {
-  background: #bce5d6;
-  color: #173e35;
+  background: var(--selection);
+  color: var(--selected-text);
 }
 svg {
   flex-shrink: 0;
@@ -185,7 +170,7 @@ p {
 .problem {
   font-size: 13px;
   color: var(--danger);
-  background: #fff3f1;
+  background: var(--danger-bg);
   padding: 12px 14px;
   border-radius: var(--radius);
   overflow-wrap: anywhere;
@@ -221,17 +206,17 @@ p {
 }
 .btn-primary {
   background: var(--brand);
-  color: #fff;
-  box-shadow: 0 1px 2px #11382e12;
+  color: var(--on-brand);
+  box-shadow: var(--shadow-sm);
 }
 .btn-primary:enabled:hover {
-  background: var(--brand-dark);
+  background: var(--brand-hover);
 }
 .btn-outline {
   background: var(--surface);
-  border-color: #d5deda;
-  color: #31413d;
-  box-shadow: 0 1px 2px #11382e08;
+  border-color: var(--control-line);
+  color: var(--text);
+  box-shadow: var(--shadow-sm);
 }
 .btn-outline:enabled:hover,
 .btn-ghost:enabled:hover {
@@ -246,14 +231,14 @@ p {
   background: var(--tint);
 }
 .btn-soft:enabled:hover {
-  background: #d6ebe2;
+  background: color-mix(in srgb, var(--brand) 8%, var(--tint));
 }
 .btn-danger {
-  background: var(--danger);
-  color: #fff;
+  background: var(--danger-solid);
+  color: white;
 }
 .btn-danger:enabled:hover {
-  background: #93252c;
+  background: var(--danger-hover);
 }
 .btn-sm {
   padding: 0 10px;
@@ -283,7 +268,7 @@ p {
   gap: 7px;
   min-width: 0;
   font-weight: 500;
-  color: #34443f;
+  color: var(--text);
 }
 .field small {
   font-weight: 400;
@@ -292,8 +277,8 @@ input:not([type='checkbox'], [type='radio'], [type='range'], [type='file']),
 textarea,
 select,
 .input {
-  border: 1px solid #d7dfdb;
-  background: #fff;
+  border: 1px solid var(--control-line);
+  background: var(--surface);
   color: var(--ink);
   padding: 9px 12px;
   font-size: 14px;
@@ -312,7 +297,7 @@ select {
 }
 input::placeholder,
 textarea::placeholder {
-  color: #909d98;
+  color: var(--subtle);
 }
 textarea {
   resize: vertical;
@@ -322,8 +307,8 @@ input:not([type='checkbox'], [type='radio'], [type='range'], [type='file']):focu
 textarea:focus,
 select:focus,
 .input:focus-within {
-  border-color: #359382;
-  box-shadow: 0 0 0 3px #157a6412;
+  border-color: var(--focus);
+  box-shadow: var(--focus-ring);
 }
 input {
   accent-color: var(--brand);
@@ -361,7 +346,7 @@ input {
 .style-choice {
   border-radius: 8px;
   border: 1px solid var(--line);
-  color: #45534f;
+  color: var(--text);
   font-size: 13px;
   padding: 6px 12px;
 }
@@ -373,19 +358,19 @@ input {
 }
 .chip:hover,
 .style-choice:hover {
-  border-color: #9dbbb0;
+  border-color: var(--focus);
 }
 .chip[aria-pressed='true'],
 .style-choice[aria-pressed='true'] {
-  background: #f1faf5;
+  background: var(--active-bg);
   color: var(--brand);
-  border-color: #6da695;
+  border-color: var(--brand);
 }
 .veil {
   position: fixed;
   z-index: 80;
   inset: 0;
-  background: #0a1e1b61;
+  background: var(--veil);
   backdrop-filter: blur(3px);
 }
 .dialog {
@@ -399,7 +384,8 @@ input {
   overflow: auto;
   display: grid;
   gap: 18px;
-  background: #fff;
+  background: var(--float);
+  border: 1px solid var(--line);
   border-radius: 16px;
   padding: 24px;
   box-shadow: var(--shadow);
@@ -492,7 +478,7 @@ input {
   }
 }
 .segments {
-  background: #f0f3f1;
+  background: var(--wash);
   border-radius: 9px;
   padding: 3px;
   display: flex;
@@ -507,13 +493,13 @@ input {
 }
 .segments button[aria-pressed='true'] {
   color: var(--brand-dark);
-  background: white;
-  box-shadow: 0 1px 3px #16332815;
+  background: var(--segment-active);
+  box-shadow: var(--shadow-sm);
   font-weight: 600;
 }
 progress {
   appearance: none;
-  background: #e1eae5;
+  background: var(--track);
   border: none;
   border-radius: 10px;
   height: 8px;
@@ -522,7 +508,7 @@ progress {
   color: var(--brand);
 }
 progress::-webkit-progress-bar {
-  background: #e1eae5;
+  background: var(--track);
 }
 progress::-webkit-progress-value {
   background: var(--brand);
@@ -539,10 +525,10 @@ progress::-moz-progress-bar {
   padding: 3px 9px;
 }
 .tag-ok {
-  background: #eef8f3;
-  color: var(--brand);
+  background: var(--success-bg);
+  color: var(--success);
 }
 .tag-warn {
-  color: #a34c1d;
-  background: #fff5eb;
+  color: var(--warn);
+  background: var(--warn-bg);
 }

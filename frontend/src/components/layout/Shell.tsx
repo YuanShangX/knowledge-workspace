@@ -20,6 +20,7 @@ import { unsavedWork } from '@/components/note-editor/draft'
 import { showError } from '@/api/client'
 import { Button } from '@/components/ui/button'
 import { Modal } from '@/components/ui/common'
+import { ThemeMenu, ThemeOptions } from '@/components/ui/ThemePicker'
 import { useUI } from '@/stores/ui'
 import { FocusBadge } from '@/components/planning/FocusBadge'
 import { ReviewStatus } from '@/components/reviews/ReviewStatus'
@@ -94,6 +95,7 @@ export function Shell({ user, children }: { user: Account; children: ReactNode }
         </nav>
         <FocusBadge />
         <ReviewStatus />
+        <ThemeMenu />
         <div className="nav-user">
           <NavLink to="/settings" title={user.username}>
             <div className="avatar">{user.username[0]}</div>
@@ -117,6 +119,7 @@ export function Shell({ user, children }: { user: Account; children: ReactNode }
             </NavLink>
           ))}
         </nav>
+        <ThemeOptions compact />
       </Modal>
       <Modal
         open={leaving}

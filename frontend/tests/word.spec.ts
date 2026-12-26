@@ -26,6 +26,12 @@ test('DOCX 双页转换、Word 原文和正文检索定位使用同一份讲义'
   await expect(word).toContainText('进程调度')
   await expect(word).toContainText('进程同步')
   await expect(word).toContainText('Semaphore and mutual exclusion')
+  await page.getByTitle('切换主题').click()
+  await page.getByRole('menuitemradio', { name: '深色' }).click()
+  await expect(page.locator('html')).toHaveCSS('color-scheme', 'dark')
+  const paper = word.locator('section.docx').first()
+  await expect(paper).toHaveCSS('color-scheme', 'light')
+  await expect(paper).toHaveCSS('background-color', 'rgb(255, 255, 255)')
   await screenshot(page, 'word-original')
   if (!paginated) return
   await page.getByRole('button', { name: '分页预览' }).click()

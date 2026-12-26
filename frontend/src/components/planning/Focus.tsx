@@ -49,7 +49,7 @@ export function FocusPanel({
       </h2>
       <div
         className="focus-face"
-        style={{ background: 'conic-gradient(var(--brand) ' + 100 * ratio + '%,#e4eeea 0)' }}
+        style={{ background: `conic-gradient(var(--brand) ${100 * ratio}%, var(--track) 0)` }}
       >
         <div>
           <strong>{clockText(seconds)}</strong>

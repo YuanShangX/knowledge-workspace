@@ -10,7 +10,7 @@
   display: flex;
   align-items: center;
   gap: 5px;
-  color: #354641;
+  color: var(--text);
   font-size: 14px;
   border-radius: 7px;
   padding: 0 8px;
@@ -36,9 +36,9 @@
 }
 .mastery {
   border-radius: 12px;
-  background: #f1f7f4;
+  background: var(--wash);
   padding: 18px;
-  color: #28493e;
+  color: var(--text);
 }
 .mastery b {
   color: var(--brand);
